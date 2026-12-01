@@ -1,14 +1,25 @@
 # Bhuwan Prasad Dhamala
 
-Machine learning engineer in Busan, South Korea, originally from Nepal.
+Machine learning engineer in Busan, South Korea, originally from Nepal. I study Intelligent Computing at Dong-Eui University (graduating 2028), where I'm the elected International Student President. I speak English, Korean, Nepali, Hindi, Urdu and Bengali.
 
-I build applied AI systems from start to finish: the data pipeline, the model, and the API and interface people use. Most of my projects work with real-world data, from river gauge readings for flood warnings to circuit netlists for PCB routing and mass-spectrometry runs for lab quality control. Long term, I want to work in AI research.
+I build applied AI systems from start to finish: the data pipeline, the model, and the API and interface people use. Most of my projects work with real-world data, from river gauge readings for flood warnings to circuit netlists for PCB routing and mass-spectrometry runs for lab quality control. Right now I'm exploring computer vision, LLMs and AI agents, and long term I want to work in AI research.
 
-- Machine Learning Engineer (part-time) at [Wellmatix](https://github.com/Wellmatix-Bio), working on AI for drug and materials discovery
-- Intelligent Computing student at Dong-Eui University, graduating in 2028
-- President of the International Student Council at Dong-Eui Global College
-- Currently exploring computer vision, LLMs and AI agents
-- Languages: English, Korean, Nepali, Hindi, Urdu, Bengali
+## Experience
+
+### Machine Learning Engineer · [Wellmatix](https://github.com/Wellmatix-Bio)
+*Jun 2026 – present · Part-time, remote*
+
+Build pipelines for the company's machine learning projects in drug and materials discovery, and integrate and test their API endpoints.
+
+### International Student President · Dong-Eui University
+*Mar 2026 – present · Busan*
+
+Elected to represent all international students at Dong-Eui Global College. Coordinated their participation in a Busan city festival connected to the Busan One Asia Festival: made the posters, QR codes and slides, and handled the Korean-language applications.
+
+### Marketing Executive · Metalogic Software Pvt. Ltd.
+*May 2024 – Nov 2026 · Contract, Nepal*
+
+Worked as the bridge between customers and the development team, turning client needs into clear requirements for developers.
 
 ## Projects
 
@@ -47,13 +58,32 @@ A social network for university students with a post feed, comments, profiles, a
 - **MSF ScoreCard:** quality-control and readiness scoring for LC-MS (liquid chromatography-mass spectrometry) data, built as a Python package
 - **Material Data Card:** validation of engineering materials data
 
-## Stack
+## Tech stack
 
-- **Programming:** Python, JavaScript, TypeScript, PHP, SQL, C, C++
-- **Machine learning:** PyTorch, TensorFlow, scikit-learn, XGBoost, Hugging Face Transformers, OpenCV
-- **Backend and databases:** FastAPI, Flask, PostgreSQL/PostGIS, MySQL, Supabase
-- **Frontend and mobile:** React, Next.js, Tailwind CSS, Three.js, React Native (Expo)
-- **Infrastructure:** Docker, Git, Linux, Google Cloud, Hugging Face Spaces
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=py,ts,js,php,cpp,c" alt="Python, TypeScript, JavaScript, PHP, C++, C" /></td>
+  </tr>
+  <tr>
+    <td><b>Machine learning</b></td>
+    <td><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" alt="PyTorch, TensorFlow, scikit-learn, OpenCV" /></td>
+  </tr>
+  <tr>
+    <td><b>Backend and databases</b></td>
+    <td><img src="https://skillicons.dev/icons?i=fastapi,flask,postgres,mysql,supabase" alt="FastAPI, Flask, PostgreSQL, MySQL, Supabase" /></td>
+  </tr>
+  <tr>
+    <td><b>Frontend and mobile</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,threejs,vite,html,css" alt="React and React Native, Next.js, Tailwind CSS, Three.js, Vite, HTML, CSS" /></td>
+  </tr>
+  <tr>
+    <td><b>Tools and cloud</b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,linux,gcp,vscode" alt="Docker, Git, GitHub, GitHub Actions, Linux, Google Cloud, VS Code" /></td>
+  </tr>
+</table>
+
+I also work with Hugging Face Transformers, XGBoost, PostGIS, MapLibre, Expo and MQTT.
 
 ## Contact
 
