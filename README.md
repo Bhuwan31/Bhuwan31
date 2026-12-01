@@ -1,98 +1,60 @@
+# Bhuwan Prasad Dhamala
 
-<h1 align="center">Hi 👋, I'm Bhuwan Prasad Dhamala</h1>
+Machine learning engineer in Busan, South Korea, originally from Nepal.
 
-<h3 align="center">
-  AI/ML Developer | Applied AI | Software Engineering
-</h3>
+I build applied AI systems from start to finish: the data pipeline, the model, and the API and interface people use. Most of my projects work with real-world data, from river gauge readings for flood warnings to circuit netlists for PCB routing and mass-spectrometry runs for lab quality control. Long term, I want to work in AI research.
 
-<p align="center">
-  Building intelligent applications and solving
-  real-world engineering problems.
-</p>
+- Machine Learning Engineer (part-time) at [Wellmatix](https://github.com/Wellmatix-Bio), working on AI for drug and materials discovery
+- Intelligent Computing student at Dong-Eui University, graduating in 2028
+- President of the International Student Council at Dong-Eui Global College
+- Currently exploring computer vision, LLMs and AI agents
+- Languages: English, Korean, Nepali, Hindi, Urdu, Bengali
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Bhuwan31&label=Profile%20Views&color=blue&style=flat" />
-</p>
+## Projects
 
----
+### [AMHEWS](https://github.com/Bhuwan31/AlarmSystem)
 
-### 🚀 About Me
+A flood early-warning and evacuation-support system, configurable for any country, with Nepal as the first deployment target. It ingests live readings from 316 river and 513 rain stations run by Nepal's Department of Hydrology and Meteorology, reassesses flood risk every two minutes, and proposes warnings that only authorized officials can issue. Critical alerts need two approvers with MFA, and every approval is written to a hash-chained audit log. The forecasting models (XGBoost and LSTM for river flow, a Double DQN for warning levels) are advisory only; they were trained on 2019-2022 GloFAS and ERA5 data for 24 stations and tested on 2023-2024. An Isolation Forest flags faulty gauge readings.
 
-- 🎓 AI Student at Dong-Eui University, South Korea
-- 🤖 Interested in Machine Learning and Deep Learning
-- 🧠 Exploring Computer Vision, LLMs and AI Agents
-- ⚙️ Building practical AI-powered applications
-- ☁️ Interested in ML Engineering
-- 📍 Busan, South Korea
+*Python · FastAPI · PostgreSQL/PostGIS · Next.js · MapLibre · PyTorch · MQTT*
 
----
+### PCB-AI
 
-### 💻 Programming Languages & Technologies
+Automatic component placement and trace routing for a smartwatch circuit board. It implements five placement methods (heuristic, simulated annealing, PPO, DQN and planar) and five routing methods (A*/MCTS, rip-up and reroute, multilayer 3D A*, PathFinder and FreeRouting), with a FastAPI backend and a Three.js frontend deployed on Hugging Face Spaces. The key finding: the board's hub-and-spoke netlist puts a structural ceiling on what sequential routers can complete.
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,js,ts,react,flask,fastapi,docker,gcp,git,github,linux,vscode&perline=7" />
-</p>
+*Python · FastAPI · Three.js · Hugging Face Spaces*
 
-### 🧠 AI & Machine Learning
+### [LifeAR](https://github.com/Bhuwan31/LifeAR)
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=pytorch,opencv,tensorflow,sklearn&perline=7" />
-</p>
+An offline-first mobile app that guides a bystander through emergency first aid. The camera view overlays visual guides for CPR, choking, bleeding and burns, and panic mode counts down three seconds before dialing 119. It also reads emergency phrases aloud in six languages, including Korean and Nepali, and has a CPR training mode that scores compression rate.
 
----
+*React Native · Expo · JavaScript*
 
-### 🔥 Featured Projects
+### MYJOBS
 
-| Project | Description |
-|---|---|
-| PCB AI Auto-Layout | AI-assisted PCB design |
-| LCMS Analysis | Scientific data processing |
-| Material Data Card | Engineering data validation |
-| MYJOBS | Full-stack application |
-| Campus Connect | Campus platform |
+A bilingual English and Korean platform for professional services, with role-based access for users, professionals and administrators.
 
----
+*React · TypeScript · Vite · Tailwind CSS · shadcn/ui · PHP · MySQL*
 
-### 📊 GitHub Statistics
+### [Campus Connect](https://github.com/Bhuwan31/campus_connectv4)
 
-<p align="center">
-  <img height="165"
-  src="https://github-readme-stats.vercel.app/api?username=Bhuwan31&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhuwan31&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+A social network for university students with a post feed, comments, profiles, admin announcements and friend suggestions scored by department, mood and distance. Written in plain PHP and JavaScript without a framework, using bcrypt password hashing and PDO prepared statements.
 
-<p align="center">
-  <img width="90%"
-  src="https://streak-stats.demolab.com?user=Bhuwan31&theme=tokyonight&hide_border=true" />
-</p>
+*JavaScript · PHP · MySQL*
 
----
+### Other work
 
-### 🌐 Connect With Me
+- **MSF ScoreCard:** quality-control and readiness scoring for LC-MS (liquid chromatography-mass spectrometry) data, built as a Python package
+- **Material Data Card:** validation of engineering materials data
 
-<p align="left">
-  <a href="https://github.com/Bhuwan31" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/bhuwan-prasad-dhamala/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:bhuwandhamala31@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+## Stack
 
-  <a href="https://www.kaggle.com/YOUR_USERNAME" target="_blank">
-    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
-  </a>
-  <a href="https://leetcode.com/YOUR_USERNAME/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-  </a>
-</p>
+- **Programming:** Python, JavaScript, TypeScript, PHP, SQL, C, C++
+- **Machine learning:** PyTorch, TensorFlow, scikit-learn, XGBoost, Hugging Face Transformers, OpenCV
+- **Backend and databases:** FastAPI, Flask, PostgreSQL/PostGIS, MySQL, Supabase
+- **Frontend and mobile:** React, Next.js, Tailwind CSS, Three.js, React Native (Expo)
+- **Infrastructure:** Docker, Git, Linux, Google Cloud, Hugging Face Spaces
 
+## Contact
 
----
-
-<p align="center">
-  <i>Learning, building, and engineering the future with AI.</i>
-</p>
+[bhuwandhamala31@gmail.com](mailto:bhuwandhamala31@gmail.com) · [LinkedIn](https://www.linkedin.com/in/bhuwan-prasad-dhamala/) · [Hugging Face](https://huggingface.co/Bhuwan31)
