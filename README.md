@@ -87,4 +87,4 @@ I also work with Hugging Face Transformers, XGBoost, PostGIS, MapLibre, Expo and
 
 ## Contact
 
-[bhuwandhamala31@gmail.com](mailto:bhuwandhamala31@gmail.com) · [LinkedIn](https://www.linkedin.com/in/bhuwan-prasad-dhamala/) 
+[Email](mailto:bhuwandhamala31@gmail.com) · [LinkedIn](https://www.linkedin.com/in/bhuwan-prasad-dhamala/) 
